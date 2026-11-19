@@ -94,7 +94,7 @@ resource "some_compute_instance" "host" {
   # ...
   provisioner "remote-exec" {
     inline = [
-      "kvault-cli enroll --url https://vault.example.com --code ${ephemeral.hubdeck_kvault_machine_enrollment_code.host.code} --name prod-worker-03",
+      "kvault enroll --url https://vault.example.com --code ${ephemeral.hubdeck_kvault_machine_enrollment_code.host.code} --name prod-worker-03",
     ]
   }
 }
@@ -197,7 +197,7 @@ ephemeral "hubdeck_kvault_secret" "docker_hub" {
   require an admin (human SSO) credential this provider never holds.
 - Write secrets — only the ephemeral *read* path exists.
 - Generate or hold a host's own Ed25519 keypair — that still happens on
-  the host itself (`kvault-cli enroll`), using the `code` this provider
+  the host itself (`kvault enroll`), using the `code` this provider
   mints as the one-time credential.
 
 ## Development

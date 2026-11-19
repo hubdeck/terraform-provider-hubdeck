@@ -181,7 +181,7 @@ resource "hubdeck_kvault_machine_enrollment" "host" {
 			{
 				// Same config (no diff) — but PreConfig simulates the host
 				// enrolling out-of-band (what a real redemption via
-				// `kvault-cli enroll` would do server-side) just before
+				// `kvault enroll` would do server-side) just before
 				// this step's plan, which always refreshes current state
 				// first. Confirms Read actually calls the resolve
 				// endpoint and picks up a key_id that appeared since the
