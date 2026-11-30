@@ -59,7 +59,7 @@ func (p *kvaultProvider) Metadata(_ context.Context, _ provider.MetadataRequest,
 
 func (p *kvaultProvider) Schema(_ context.Context, _ provider.SchemaRequest, resp *provider.SchemaResponse) {
 	resp.Schema = schema.Schema{
-		Description: "Manages machine enrollment codes and reads secrets from a KVault instance (https://github.com/hsuk-io/kvault), authenticated as a canMintEnrollments Service Token. See that project's CLAUDE.md for the full security model this provider deliberately stays within.",
+		Description: "Manages machine enrollment codes and reads secrets from a KVault instance (https://github.com/hubdeck/kvault), authenticated as a canMintEnrollments Service Token. See that project's CLAUDE.md for the full security model this provider deliberately stays within.",
 		Attributes: map[string]schema.Attribute{
 			"endpoint": schema.StringAttribute{
 				Optional:    true,

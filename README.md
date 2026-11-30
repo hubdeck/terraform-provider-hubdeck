@@ -1,7 +1,7 @@
 # terraform-provider-hubdeck
 
 A Terraform/OpenTofu provider for Hubdeck apps. Today it implements only
-[KVault](https://github.com/hsuk-io/kvault)'s resources (the `hubdeck_kvault_*`
+[KVault](https://github.com/hubdeck/kvault)'s resources (the `hubdeck_kvault_*`
 types below), scoped deliberately narrow: it authenticates as a single
 `canMintEnrollments` Service Token and can only mint/revoke machine
 enrollment codes and read secrets. It has no concept of an "admin"
